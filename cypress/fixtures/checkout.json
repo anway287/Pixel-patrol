@@ -1,0 +1,12 @@
+{
+  "validShipping": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "zip": "10001"
+  },
+  "invalidShipping": {
+    "firstName": "",
+    "lastName": "Doe",
+    "zip": "10001"
+  }
+}

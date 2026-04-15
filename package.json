@@ -1,0 +1,19 @@
+{
+  "name": "cypress-web-tests",
+  "version": "1.0.0",
+  "description": "Cypress E2E + API test suite for SauceDemo — JS, no framework needed",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:headed": "cypress run --headed",
+    "cy:run:login": "cypress run --spec 'cypress/e2e/login.cy.js'",
+    "cy:run:cart": "cypress run --spec 'cypress/e2e/cart.cy.js'",
+    "cy:run:checkout": "cypress run --spec 'cypress/e2e/checkout.cy.js'",
+    "cy:run:api": "cypress run --spec 'cypress/e2e/api.cy.js'"
+  },
+  "devDependencies": {
+    "cypress": "^13.7.2",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  }
+}
